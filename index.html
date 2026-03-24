@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TWY</title>
+    <link rel="stylesheet" href="./CSS/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>Medição de grandezas fisicas</h1>
+        <div class="cabecalho">
+            <div class="header-right">
+                <div class="custom-select"> 
+                    <nav>
+                        <select onchange="window.location.href=this.value">
+                            <option value="" disabled selected>Selecione um tópico</option>
+                            <option value="./HTML/arduino.html">Arduino</option>
+                            <option value="./HTML/medidas.html">Medidas</option>
+                            <option value="./HTML/projetos.html">Projetos</option>
+                            <option value="./HTML/sensor.html">Sensor</option>
+                            <option value="./HTML/temperatura.html">Temperatura</option>
+                            <option value="./contatos.html">Contatos</option>
+                        </select>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="intro">
+            <div class="intro-text">
+                <p>Esta portfólio apresenta os principais projetos desenvolvidos.</p>
+            </div>
+            <nav>
+                <a href="./HTML/contatos.html">
+                     <div class="intro-image">
+                        <i class="fa-solid fa-address-book"></i>
+                    </div>
+                </a>
+            </nav>
+           
+        </section>
+
+        <section class="portfolio">
+            <div class="grid">
+
+                <nav>
+                    <a href="./HTML/temperatura.html">
+                        <div class="card">
+                            <div class="card-image">
+                                <i class="fa-solid fa-bolt-lightning"></i>
+                            </div>
+                            <div class="card-footer">Temperatura</div>
+                        </div>
+                    </a>
+                </nav>
+
+                <nav>
+                    <a href="./HTML/medidas.html">
+                        <div class="card">
+                            <div class="card-image">
+                                <i class="fa-solid fa-database"></i>
+                            </div>
+                            <div class="card-footer">Medida</div>
+                        </div>
+                    </a>
+                </nav>
+
+                <nav>
+                    <a href="./HTML/sensor.html">
+                        <div class="card">
+                            <div class="card-image">
+                                <i class="fa-solid fa-wifi"></i>
+                            </div>
+                            <div class="card-footer">Sensor</div>
+                        </div>
+                    </a>
+                </nav>
+
+                <nav>
+                    <a href="./HTML/arduino.html">
+                        <div class="card">
+                            <div class="card-image">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <div class="card-footer">Arduino</div>
+                        </div>
+                    </a>
+                </nav>
+
+                <nav>
+                    <a href="./HTML/projetos.html">
+                        <div class="card">
+                            <div class="card-image">
+                                <i class="fa-solid fa-microchip"></i>
+                            </div>
+                            <div class="card-footer">Projetos</div>
+                        </div>
+                    </a>
+                </nav>
+
+
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>By Matheus Gomes Steingräber</p>
+        <p>TWY</p>
+    </footer>
+</body>
+</html>

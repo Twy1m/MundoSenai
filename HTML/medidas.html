@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TWY - Medidas</title>
+    <link rel="stylesheet" href="../CSS/geral.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <h1>TWY / Medidas</h1>
+        <div class="header-right">
+            <div class="custom-select">
+                <nav>
+                    <select onchange="window.location.href=this.value">
+                        <option value="" disabled selected>Selecione um tópico</option>
+                        <option value="./arduino.html">Arduino</option>
+                        <option value="./projetos.html">Projetos</option>
+                        <option value="./sensor.html">Sensor</option>
+                        <option value="./temperatura.html">Temperatura</option>
+                        <option value="./contatos.html">Contatos</option>
+                    </select>
+                </nav>
+            </div>
+            <nav>
+                <a href="../index.html">
+                    <div class="home-icon">
+                        <i class="fa-solid fa-house"></i>
+                    </div>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro">
+            <div class="intro-text">
+                <p>Nesta página você encontrará os fundamentos de medição de grandezas físicas: o conceito de medida, múltiplos e submúltiplos, precisão, exatidão, o multímetro e a Ponte de Wheatstone.</p>
+            </div>
+        </section>
+
+        <section class="portfolio">
+            <div class="grid">
+
+                <!-- O que é medida -->
+                <div class="card">
+                    <div class="card-content">
+                        <h2>O que é Medida?</h2>
+                        <div class="info-grid">
+                            <p>
+                                <strong>Medida</strong> é o processo de comparar uma grandeza física desconhecida com um padrão de referência estabelecido. O resultado de uma medição é sempre um número acompanhado de uma unidade. Por exemplo: 25 °C, 12 V, 330 Ω. O <strong>Sistema Internacional de Unidades (SI)</strong> define as sete grandezas fundamentais: comprimento (metro, m), massa (quilograma, kg), tempo (segundo, s), corrente elétrica (ampere, A), temperatura termodinâmica (kelvin, K), quantidade de matéria (mol) e intensidade luminosa (candela, cd). Todas as demais grandezas (tensão, resistência, potência etc.) são derivadas dessas. A qualidade de uma medida depende do instrumento, da técnica de medição e das condições ambientais no momento da leitura.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Múltiplos e submúltiplos -->
+                <div class="card">
+                    <div class="card-content">
+                        <h2>Múltiplos e Submúltiplos de Unidades</h2>
+                        <div class="info-grid">
+                            <p>
+                                Para facilitar a expressão de valores muito grandes ou muito pequenos, o SI define prefixos que representam potências de 10. Os mais utilizados em eletroeletrônica são:<br><br>
+                                <span>Múltiplos (valores grandes):</span><br>
+                                kilo (k) = 10³ → Ex: 1 kΩ = 1000 Ω<br>
+                                Mega (M) = 10⁶ → Ex: 1 MΩ = 1.000.000 Ω<br>
+                                Giga (G) = 10⁹<br><br>
+                                <span>Submúltiplos (valores pequenos):</span><br>
+                                mili (m) = 10⁻³ → Ex: 1 mA = 0,001 A<br>
+                                micro (µ) = 10⁻⁶ → Ex: 1 µF = 0,000001 F<br>
+                                nano (n) = 10⁻⁹ → Ex: 1 nF = 10⁻⁹ F<br>
+                                pico (p) = 10⁻¹² → Ex: 1 pF = 10⁻¹² F<br><br>
+                                Exemplo prático: uma resistência de 4,7 kΩ equivale a 4700 Ω; uma corrente de 2,5 mA equivale a 0,0025 A.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Precisão na medida -->
+                <div class="card">
+                    <div class="card-content">
+                        <h2>O que é Precisão na Medida?</h2>
+                        <div class="info-grid">
+                            <p>
+                                <strong>Precisão</strong> refere-se à capacidade de um instrumento de repetir o mesmo resultado ao medir a mesma grandeza várias vezes, independentemente de esse resultado estar correto ou não. Um instrumento preciso produz leituras próximas entre si, com baixa dispersão estatística. A precisão está relacionada à <strong>resolução</strong> do instrumento — menor divisão de escala que ele consegue distinguir — e à <strong>repetibilidade</strong> das medições. Um multímetro digital de 4 dígitos é mais preciso que um de 3 dígitos, pois consegue expressar variações menores. Pode-se ter um instrumento muito preciso, mas pouco exato, se as leituras são consistentes porém afastadas do valor real (erro sistemático).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exatidão na medida -->
+                <div class="card">
+                    <div class="card-content">
+                        <h2>O que é Exatidão de Medida?</h2>
+                        <div class="info-grid">
+                            <p>
+                                <strong>Exatidão</strong> (ou acurácia) é o grau de concordância entre o valor medido e o valor verdadeiro (ou de referência) da grandeza. Um instrumento exato fornece leituras próximas ao valor real. A exatidão depende da calibração do instrumento e da eliminação de erros sistemáticos. A diferença entre medida e valor real chama-se <strong>erro absoluto</strong>. O <strong>erro relativo</strong> é o erro absoluto dividido pelo valor real, expresso em porcentagem. Na prática industrial, instrumentos são periodicamente calibrados com padrões rastreáveis ao INMETRO para garantir exatidão. <strong>Resumo:</strong> precisão = reprodutibilidade; exatidão = proximidade ao valor real. O instrumento ideal é ao mesmo tempo preciso e exato.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Multímetro -->
+                <div class="card">
+                    <div class="card-content">
+                        <h2>O que é o Multímetro?</h2>
+                        <div class="info-grid">
+                            <p>
+                                O <strong>multímetro</strong> é o instrumento de medição elétrica mais versátil e utilizado em laboratórios e na indústria. Ele é capaz de medir diversas grandezas em um único equipamento:<br><br>
+                                <span>Tensão CC/CA (Voltímetro):</span> mede diferença de potencial elétrico em Volts.<br>
+                                <span>Corrente CC/CA (Amperímetro):</span> mede fluxo de carga elétrica em Amperes.<br>
+                                <span>Resistência (Ohmímetro):</span> mede a oposição ao fluxo de corrente em Ohms.<br>
+                                <span>Capacitância:</span> mede a capacidade de armazenar carga em Farads.<br>
+                                <span>Frequência:</span> mede ciclos por segundo em Hz.<br>
+                                <span>Diodo:</span> verifica polaridade e queda de tensão de diodos.<br>
+                                <span>Temperatura:</span> com sonda termopar, mede temperatura.<br><br>
+                                Os multímetros digitais modernos (DMM) mostram o resultado em display numérico com alta resolução, enquanto os analógicos utilizam ponteiro e escala impressa.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medida de continuidade -->
+                <div class="card">
+                    <div class="card-content">
+                        <h2>O que é Medida de Continuidade?</h2>
+                        <div class="info-grid">
+                            <p>
+                                A <strong>medida de continuidade</strong> é uma função do multímetro que verifica se existe um caminho elétrico condutivo (circuito fechado) entre dois pontos. Quando há continuidade (resistência muito baixa, geralmente abaixo de 30–50 Ω), o multímetro emite um <strong>sinal sonoro (bipe)</strong>, facilitando o teste sem precisar olhar para o display. É utilizada para:<br><br>
+                                — Verificar se fios e cabos estão íntegros (sem ruptura).<br>
+                                — Testar fusíveis (queimado = sem continuidade).<br>
+                                — Verificar trilhas de PCI (placa de circuito impresso).<br>
+                                — Confirmar aterramento e conexões.<br>
+                                — Testar bobinas de relés e motores.<br><br>
+                                <strong>Atenção:</strong> nunca realize teste de continuidade em circuitos energizados. Sempre desligue a alimentação antes de medir.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ponte de Wheatstone -->
+                <div class="card">
+                    <div class="card-content">
+                        <h2>O que é a Ponte de Wheatstone?</h2>
+                        <div class="info-grid">
+                            <p>
+                                A <strong>Ponte de Wheatstone</strong> é um circuito elétrico inventado por Samuel Hunter Christie em 1833 e popularizado por Charles Wheatstone. É utilizada para medir com alta precisão resistências desconhecidas. O circuito consiste em quatro resistores dispostos em forma de losango com uma fonte de tensão e um galvanômetro (detector de corrente nula). Quando a ponte está <strong>equilibrada</strong> (corrente zero no galvanômetro), a relação entre os resistores é:<br><br>
+                                <code>R₁ / R₂ = R₃ / Rx</code><br><br>
+                                Onde <strong>Rx</strong> é a resistência desconhecida. Em sensores como o NTC e o strain gauge (extensômetro), a variação de resistência gera desequilíbrio na ponte, produzindo uma tensão proporcional à grandeza medida (temperatura, força, pressão). É a base de muitos transdutores industriais.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>By Matheus Gomes Steingräber</p>
+        <p>TWY</p>
+    </footer>
+</body>
+</html>
