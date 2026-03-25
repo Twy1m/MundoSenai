@@ -55,22 +55,28 @@
                                 <code>Distância (cm) = duração_pulso (µs) / 58</code><br><br>
                                 Alimentação: 5 V. Faixa de medição: 2 cm a 400 cm. Ângulo de detecção: ~15°. É utilizado em robótica (desvio de obstáculos), medição de nível de líquidos, sistemas de estacionamento e alarmes de proximidade. Conexão: VCC → 5V, GND → GND, Trig → pino digital, Echo → pino digital.
                             </p>
+                            <div class="img-container1">
+                                <img src="../IMG/Ultrassonico.png" alt="">
+                            </div>
                         </div>
                     </div>
                 </div>
-
+                
                 <!-- Sensor de cor -->
                 <div class="card">
                     <div class="card-content">
                         <h2>Sensor de Cor (TCS3200 / TCS34725)</h2>
                         <div class="info-grid">
+                            <div class="img-container1">
+                                <img src="../IMG/cor.png" alt="">
+                            </div>
                             <p>
                                 O <strong>sensor de cor TCS3200</strong> utiliza uma matriz de fotodetectores com filtros coloridos (vermelho, verde, azul e transparente) para identificar as componentes RGB de uma superfície iluminada. O módulo converte a intensidade de cada cor em uma frequência de onda quadrada. LEDs brancos integrados iluminam o objeto. O Arduino lê a frequência com <code>pulseIn()</code> e determina a cor predominante. O <strong>TCS34725</strong> é uma versão mais avançada com comunicação I²C e maior precisão. Aplicações incluem: sistemas de triagem industrial, verificação de qualidade por cor, robôs seguidores de linha colorida e controle de processos baseado em cor do produto. Faixa de detecção: até 1 cm de distância da superfície.
                             </p>
                         </div>
                     </div>
                 </div>
-
+                
                 <!-- Sensor de vibração -->
                 <div class="card">
                     <div class="card-content">
@@ -79,15 +85,21 @@
                             <p>
                                 O <strong>sensor de vibração SW-420</strong> detecta movimentos, choques e vibrações mecânicas. Internamente possui uma mola metálica e contatos que se fecham quando agitados, gerando um sinal digital. O módulo inclui comparador LM393 com trimpot para ajuste de sensibilidade. Saída: digital (HIGH = sem vibração / LOW = vibração detectada) ou analógica. No Arduino, pode ser ligado a interrupção externa (<code>attachInterrupt()</code>) para resposta imediata. Aplicações: alarmes contra roubo/intrusão, monitoramento de máquinas em funcionamento, detecção de falhas em motores (vibração anormal indica desbalanceamento ou rolamento danificado), dispositivos anti-queda e sistemas de segurança. Alimentação: 3,3 V ou 5 V.
                             </p>
+                            <div class="img-container2">
+                                <img src="../IMG/vibracao.png" alt="">
+                            </div>
                         </div>
                     </div>
                 </div>
-
+                
                 <!-- Sensor LDR -->
                 <div class="card">
                     <div class="card-content">
                         <h2>Sensor LDR (Light Dependent Resistor)</h2>
                         <div class="info-grid">
+                            <div class="img-container2">
+                                <img src="../IMG/ldr.png" alt="">
+                            </div>
                             <p>
                                 O <strong>LDR</strong> (fotorresistor) é um componente semicondutor cuja resistência elétrica <em>diminui</em> quando exposto à luz. Em ambientes escuros, sua resistência pode chegar a <strong>1 MΩ</strong>; sob luz intensa, cai para poucas centenas de ohms. No Arduino, é utilizado em divisor de tensão com um resistor fixo (ex.: 10 kΩ), e a tensão resultante é lida pela entrada analógica (0–1023). Aplicações típicas:<br><br>
                                 — Acionamento automático de iluminação pública (ligar ao anoitecer).<br>
@@ -100,7 +112,7 @@
                         </div>
                     </div>
                 </div>
-
+                
                 <!-- Sensor NTC / PTC -->
                 <div class="card">
                     <div class="card-content">
@@ -110,15 +122,21 @@
                                 <strong>NTC (Negative Temperature Coefficient):</strong> a resistência <em>diminui</em> com o aumento da temperatura. É o termistor mais comum em medições de temperatura, com alta sensibilidade e baixo custo. Faixa típica: −55 °C a +150 °C. No Arduino, usa-se divisor de tensão e equação de Steinhart-Hart ou beta-aproximação para conversão.<br><br>
                                 <strong>PTC (Positive Temperature Coefficient):</strong> a resistência <em>aumenta</em> com o aumento da temperatura. Possuem comportamento não-linear acentuado a partir de uma temperatura de comutação. São amplamente usados como <strong>autoprotetores de circuito</strong> (fusíveis ressetáveis), pois ao superaquecer aumentam drasticamente a resistência, limitando a corrente. Também são usados em aquecedores autoreguláveis (cerâmica PTC) e como sensores de sobretemperatura em motores. A principal diferença: NTC para medição de temperatura, PTC para proteção.
                             </p>
+                            <div class="img-container1">
+                                <img src="../IMG/ptc.png" alt="">
+                            </div>
                         </div>
                     </div>
                 </div>
-
+                
                 <!-- Atuador Relé -->
                 <div class="card">
                     <div class="card-content">
                         <h2>Atuador Relé</h2>
                         <div class="info-grid">
+                            <div class="img-container3">
+                                <img src="../IMG/rele.png" alt="">
+                            </div>
                             <p>
                                 O <strong>relé</strong> é um atuador eletromecânico que funciona como uma chave controlada eletricamente. Internamente possui uma bobina que, ao ser energizada (tipicamente 5 V), gera um campo magnético que atrai uma armadura metálica, fechando ou abrindo um contato elétrico. Isso permite que o Arduino (que trabalha com sinais de baixa tensão e corrente) controle cargas de alta potência como motores 220 V, lâmpadas, resistências e eletroválvulas.<br><br>
                                 <span>Terminais do contato:</span><br>

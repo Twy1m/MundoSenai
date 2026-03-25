@@ -53,6 +53,9 @@
                             <p>
                                 <strong>Temperatura</strong> é uma grandeza física que mede o grau de agitação das moléculas de um corpo. Quanto maior a agitação molecular, maior é a temperatura. Ela é uma propriedade intensiva da matéria, ou seja, não depende da quantidade de substância presente. As principais escalas de temperatura são: <strong>Celsius (°C)</strong>, usada no Brasil e na maioria dos países; <strong>Kelvin (K)</strong>, usada na ciência (escala absoluta, 0 K = −273,15 °C); e <strong>Fahrenheit (°F)</strong>, usada nos EUA. A temperatura determina o sentido do fluxo de calor entre dois corpos em contato: sempre do mais quente para o mais frio, até o equilíbrio térmico.
                             </p>
+                            <div class="img-container">
+                                <img src="../IMG/temperatura.png" alt="">
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -62,6 +65,9 @@
                     <div class="card-content">
                         <h2>O que é Calor?</h2>
                         <div class="info-grid">
+                            <div class="img-container">
+                                <img src="../IMG/calor.png" alt="">
+                            </div>
                             <p>
                                 <strong>Calor</strong> é a forma de energia que se transfere de um corpo para outro em função de uma diferença de temperatura. O calor flui espontaneamente do corpo de maior temperatura para o de menor temperatura. Calor e temperatura são conceitos distintos: temperatura é uma propriedade do corpo, enquanto o calor é energia em trânsito. A unidade de calor no Sistema Internacional é o <strong>Joule (J)</strong>, mas também é comum o uso da <strong>caloria (cal)</strong>, onde 1 cal = 4,186 J. Os três modos de transferência de calor são: <strong>condução</strong> (por contato direto entre sólidos), <strong>convecção</strong> (por movimento de fluidos) e <strong>irradiação</strong> (por ondas eletromagnéticas, sem necessidade de meio material).
                             </p>
@@ -89,6 +95,9 @@
                             <p>
                                 O <strong>sensor NTC</strong> é um tipo de termistor cuja resistência elétrica <em>diminui</em> conforme a temperatura aumenta. A sigla NTC vem do inglês <em>Negative Temperature Coefficient</em>. É amplamente utilizado em sistemas de controle de temperatura por sua alta sensibilidade e baixo custo. No Arduino, é conectado em um divisor de tensão com um resistor de referência: a tensão resultante é lida pela entrada analógica (valores de 0 a 1023) e convertida para temperatura via fórmula matemática (equação de Steinhart-Hart ou beta-aproximação). São comuns em aquecedores, geladeiras, impressoras 3D e sistemas de automação. Sua faixa típica de operação vai de −55 °C a +150 °C.
                             </p>
+                            <div class="img-container2">
+                                <img src="../IMG/NTC.webp" alt="">
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -98,6 +107,9 @@
                     <div class="card-content">
                         <h2>Sensor Termopar Tipo K</h2>
                         <div class="info-grid">
+                            <div class="img-container2">
+                                <img src="../IMG/termparK.png" alt="">
+                            </div>
                             <p>
                                 O <strong>Termopar Tipo K</strong> é composto por dois fios metálicos de materiais diferentes — cromo (Ni-Cr) e alumel (Ni-Al) — unidos em uma junção. Quando há diferença de temperatura entre a junção de medição e a junção de referência, surge uma pequena tensão elétrica (efeito Seebeck), da ordem de <strong>~41 µV/°C</strong>. É o termopar mais utilizado na indústria, com faixa de operação de −200 °C a +1.372 °C. Para leitura com o Arduino, utiliza-se um amplificador de sinal como o <strong>MAX6675</strong> ou <strong>MAX31855</strong>, que amplifica o sinal de milivolts para níveis legíveis pelo ADC. Exemplo: a 100 °C, o Termopar Tipo K gera cerca de <strong>4,1 mV</strong>.
                             </p>
@@ -121,7 +133,7 @@
                                 <span>Tipo R/S</span> — Platina-Ródio → até +1768 °C (alta temperatura)<br>
                                 <span>Tipo B</span> — Platina-Ródio 30% / 6% → até +1820 °C<br><br>
                                 A escolha do termopar depende da faixa de temperatura, do ambiente corrosivo e da precisão exigida.
-                            </p>
+                            </p> 
                         </div>
                     </div>
                 </div>
@@ -164,12 +176,9 @@
                         <h2>Exemplo de Medição em Milivolts — Termopar Tipo K</h2>
                         <div class="info-grid">
                             <p>
-                                O Termopar Tipo K gera uma tensão proporcional à temperatura, da ordem de <strong>41 µV/°C</strong>. Para medir isso com um multímetro na escala de milivolts (mV), posicione as pontas de prova nos terminais do termopar: o terminal positivo (fio amarelo) e o negativo (fio vermelho, padrão IEC). Com a junção a 100 °C, o termopar gera aproximadamente <strong>4,096 mV</strong>. Para leitura com o Arduino, é necessário amplificar esse sinal. O módulo <strong>MAX6675</strong> faz isso internamente e entrega a temperatura via protocolo SPI. Exemplo de código:
+                                O Termopar Tipo K gera uma tensão proporcional à temperatura, da ordem de <strong>41 µV/°C</strong>. Para medir isso com um multímetro na escala de milivolts (mV), posicione as pontas de prova nos terminais do termopar: o terminal positivo (fio amarelo) e o negativo (fio vermelho, padrão IEC). Com a junção a 100 °C, o termopar gera aproximadamente <strong>4,096 mV</strong>. Para leitura com o Arduino, é necessário amplificar esse sinal. O módulo <strong>MAX6675</strong> faz isso internamente e entrega a temperatura via protocolo SPI.
                                 <br><br>
-                                <code>#include &lt;max6675.h&gt;<br>
-                                MAX6675 termopar(CLK, CS, DO);<br>
-                                float temp = termopar.readCelsius();<br>
-                                Serial.println(temp);</code>
+            
                             </p>
                         </div>
                     </div>

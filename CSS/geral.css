@@ -326,6 +326,22 @@ pre{
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
 }
 
+.img-stack-container {
+    display: flex;
+    flex-direction: column; /* Alinha os itens verticalmente */
+    align-items: center;    /* Centraliza horizontalmente */
+    justify-content: center;
+    gap: 20px;              /* Espaço entre a primeira e a segunda imagem */
+}
+
+.img-stack-container img {
+    width: 400px;
+    height: auto;           /* 'auto' mantém a proporção sem achatar */
+    border-radius: 10px;
+    border: 2px solid rgba(140, 100, 180, 0.4);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
 .mapa{
     align-items: center;
     text-align: center;

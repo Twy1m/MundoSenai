@@ -40,7 +40,9 @@
     <main>
         <section class="intro">
             <div class="intro-text">
-                <p>Nesta página você encontrará tudo sobre o Arduino: o que é, suas entradas e saídas, a escala analógica, comparação com o CLP Siemens CPU 1214c, dimerização por tempo e botão, e exemplos de código comentados.</p>
+                <p>Nesta página você encontrará tudo sobre o Arduino: o que é, suas entradas e saídas, a escala
+                    analógica, comparação com o CLP Siemens CPU 1214c, dimerização por tempo e botão, e exemplos de
+                    código comentados.</p>
             </div>
         </section>
 
@@ -52,167 +54,245 @@
                     <div class="card-content">
                         <h2>O que é o Arduino?</h2>
                         <div class="info-grid">
+                            <div class="img-container3">
+                                <img src="../IMG/arduino.png" alt="">
+                            </div>
                             <p>
-                                O <strong>Arduino</strong> é uma plataforma de prototipagem eletrônica de código aberto (open-source), composta por hardware e software. A placa mais comum, o <strong>Arduino Uno</strong>, possui um microcontrolador ATmega328P com clock de 16 MHz, 32 KB de memória Flash, 2 KB de RAM e 1 KB de EEPROM. Possui 14 pinos digitais (6 com PWM) e 6 entradas analógicas. O ambiente de desenvolvimento (IDE) é gratuito e baseado em C/C++ simplificado. Todo sketch (programa) possui dois blocos principais: <code>setup()</code> que roda uma vez na inicialização, e <code>loop()</code> que executa continuamente. É ideal para prototipagem rápida, educação e sistemas de automação de baixa complexidade. A vasta comunidade global oferece bibliotecas prontas para praticamente qualquer sensor ou módulo.
-                            </p>
+                                O <strong>Arduino</strong> é uma plataforma de prototipagem eletrônica de código aberto
+                                (open-source), composta por hardware e software. A placa mais comum, o <strong>Arduino
+                                    Uno</strong>, possui um microcontrolador ATmega328P com clock de 16 MHz, 32 KB de
+                                    memória Flash, 2 KB de RAM e 1 KB de EEPROM. Possui 14 pinos digitais (6 com PWM) e 6
+                                    entradas analógicas. O ambiente de desenvolvimento (IDE) é gratuito e baseado em C/C++
+                                    simplificado. Todo sketch (programa) possui dois blocos principais: <code>setup()</code>
+                                    que roda uma vez na inicialização, e <code>loop()</code> que executa continuamente. É
+                                    ideal para prototipagem rápida, educação e sistemas de automação de baixa complexidade.
+                                    A vasta comunidade global oferece bibliotecas prontas para praticamente qualquer sensor
+                                    ou módulo.
+                                </p>
+                            </div>
                         </div>
                     </div>
-                </div>
-
-                <!-- Entrada analógica e digital Arduino -->
-                <div class="card">
-                    <div class="card-content">
-                        <h2>Entradas Analógicas e Digitais no Arduino</h2>
-                        <div class="info-grid">
-                            <p>
-                                <span>Entrada Digital:</span> lê apenas dois estados — HIGH (5 V) ou LOW (0 V). Usada para botões, chaves, sensores on/off. Função: <code>digitalRead(pino)</code>. O Arduino Uno possui 14 pinos digitais (D0–D13).<br><br>
-                                <span>Entrada Analógica:</span> lê uma tensão contínua de 0 a 5 V e a converte em valor inteiro de 0 a 1023 (ADC de 10 bits). Usada para sensores de temperatura (NTC, LM35), potenciômetros, LDR e outros sensores analógicos. Função: <code>analogRead(A0)</code>. O Arduino Uno possui 6 entradas analógicas (A0–A5).<br><br>
-                                <span>Saída Digital:</span> gera HIGH (5 V) ou LOW (0 V) em um pino. Função: <code>digitalWrite(pino, HIGH)</code>. Usada para ligar/desligar LEDs, relés, buzzers.<br><br>
-                                <span>Saída Analógica (PWM):</span> simula tensão analógica variável via modulação por largura de pulso. Valores de 0 a 255. Função: <code>analogWrite(pino, 128)</code>. Disponível nos pinos com símbolo ~ (D3, D5, D6, D9, D10, D11).
-                            </p>
+                    
+                    <!-- Entrada analógica e digital Arduino -->
+                    <div class="card">
+                        <div class="card-content">
+                            <h2>Entradas Analógicas e Digitais no Arduino</h2>
+                        
+                                <div class="info-grid">
+                                    <div class="img-stack-container">
+                                        <img src="../IMG/entradaAnalog.png" alt="Entrada Analógica">
+                                        <img src="../IMG/entradaDigital.png" alt="Entrada Digital">
+                                    </div>
+                                    <p>
+                                        <span>Entrada Digital:</span> lê apenas dois estados — HIGH (5 V) ou LOW (0 V).
+                                        Usada para botões, chaves, sensores on/off. Função: <code>digitalRead(pino)</code>.
+                                        O Arduino Uno possui 14 pinos digitais (D0–D13).<br><br>
+                                        <span>Entrada Analógica:</span> lê uma tensão contínua de 0 a 5 V e a converte em
+                                    valor inteiro de 0 a 1023 (ADC de 10 bits). Usada para sensores de temperatura (NTC,
+                                    LM35), potenciômetros, LDR e outros sensores analógicos. Função:
+                                    <code>analogRead(A0)</code>. O Arduino Uno possui 6 entradas analógicas
+                                    (A0–A5).<br><br>
+                                    <span>Saída Digital:</span> gera HIGH (5 V) ou LOW (0 V) em um pino. Função:
+                                    <code>digitalWrite(pino, HIGH)</code>. Usada para ligar/desligar LEDs, relés,
+                                    buzzers.<br><br>
+                                    <span>Saída Analógica (PWM):</span> simula tensão analógica variável via modulação
+                                    por largura de pulso. Valores de 0 a 255. Função:
+                                    <code>analogWrite(pino, 128)</code>. Disponível nos pinos com símbolo ~ (D3, D5, D6,
+                                    D9, D10, D11).
+                                </p>
+                            </div>
+                            </div>
+                        
+                    </div>
+                        
+                    <!-- O que é o CLP -->
+                    <div class="card">
+                        <div class="card-content">
+                            <h2>O que é o CLP? (CPU 1214c DC/DC/DC)</h2>
+                            <div class="info-grid">
+                                <div class="img-container3">
+                                    <img src="../IMG/CLP.png" alt="">
+                                </div>
+                                <p>
+                                    O <strong>CLP (Controlador Lógico Programável)</strong>, também chamado de PLC
+                                    (<em>Programmable Logic Controller</em>), é um equipamento industrial robusto
+                                    desenvolvido para controle de processos em ambientes com vibrações, temperatura e
+                                    interferências elétricas. O modelo <strong>Siemens SIMATIC S7-1200 CPU 1214C
+                                        DC/DC/DC</strong> possui:<br><br>
+                                    — Alimentação: 24 VCC (DC)<br>
+                                    — Entradas digitais: 14 × 24 VDC<br>
+                                    — Saídas digitais: 10 × transistor (DC) — sem contato mecânico<br>
+                                    — Entradas analógicas integradas: 2 × 0–10 V (10 bits)<br>
+                                    — Comunicação: PROFINET (Ethernet industrial)<br>
+                                    — Memória de trabalho: 100 KB<br>
+                                    — Programação: TIA Portal (Step 7) com LAD, FBD, SCL<br><br>
+                                    A designação <strong>DC/DC/DC</strong> indica: alimentação DC / entradas DC / saídas
+                                    a transistor DC. Diferente do Arduino, é projetado para uso contínuo em plantas
+                                    industriais.
+                                </p>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <!-- O que é o CLP -->
-                <div class="card">
-                    <div class="card-content">
-                        <h2>O que é o CLP? (CPU 1214c DC/DC/DC)</h2>
-                        <div class="info-grid">
-                            <p>
-                                O <strong>CLP (Controlador Lógico Programável)</strong>, também chamado de PLC (<em>Programmable Logic Controller</em>), é um equipamento industrial robusto desenvolvido para controle de processos em ambientes com vibrações, temperatura e interferências elétricas. O modelo <strong>Siemens SIMATIC S7-1200 CPU 1214C DC/DC/DC</strong> possui:<br><br>
-                                — Alimentação: 24 VCC (DC)<br>
-                                — Entradas digitais: 14 × 24 VDC<br>
-                                — Saídas digitais: 10 × transistor (DC) — sem contato mecânico<br>
-                                — Entradas analógicas integradas: 2 × 0–10 V (10 bits)<br>
-                                — Comunicação: PROFINET (Ethernet industrial)<br>
-                                — Memória de trabalho: 100 KB<br>
-                                — Programação: TIA Portal (Step 7) com LAD, FBD, SCL<br><br>
-                                A designação <strong>DC/DC/DC</strong> indica: alimentação DC / entradas DC / saídas a transistor DC. Diferente do Arduino, é projetado para uso contínuo em plantas industriais.
-                            </p>
+                    <!-- Entradas e saídas no CLP -->
+                    <div class="card">
+                        <div class="card-content">
+                            <h2>Entradas e Saídas Analógicas e Digitais no CLP</h2>
+                            <div class="info-grid">
+                                <p>
+                                    <span>Entrada digital no CLP:</span> recebe sinal de 24 VDC de sensores industriais
+                                    (botoeiras, fins-de-curso, sensores capacitivos/indutivos). Utiliza isolamento
+                                    óptico (optoacoplador) para proteger o processador.<br><br>
+                                    <span>Saída digital no CLP (DC/DC/DC):</span> transistor PNP/NPN → saída a 24 VDC
+                                    para acionamento de solenoides, válvulas, relés e sinalizadores. Sem desgaste
+                                    mecânico.<br><br>
+                                    <span>Entrada analógica no CLP:</span> recebe sinais padronizados
+                                    industrialmente:<br>
+                                    — <strong>0–10 V</strong> (tensão) — padrão mais comum<br>
+                                    — <strong>4–20 mA</strong> (corrente) — padrão industrial à prova de falha (0 mA =
+                                    fio rompido)<br>
+                                    Resolução típica: 12 bits (0–27648 no S7-1200).<br><br>
+                                    <span>Saída analógica no CLP:</span> gera sinal de 0–10 V ou 4–20 mA para controlar
+                                    inversores de frequência, válvulas proporcionais e atuadores lineares. Diferente do
+                                    PWM do Arduino, é uma tensão analógica real.
+                                </p>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <!-- Entradas e saídas no CLP -->
-                <div class="card">
-                    <div class="card-content">
-                        <h2>Entradas e Saídas Analógicas e Digitais no CLP</h2>
-                        <div class="info-grid">
-                            <p>
-                                <span>Entrada digital no CLP:</span> recebe sinal de 24 VDC de sensores industriais (botoeiras, fins-de-curso, sensores capacitivos/indutivos). Utiliza isolamento óptico (optoacoplador) para proteger o processador.<br><br>
-                                <span>Saída digital no CLP (DC/DC/DC):</span> transistor PNP/NPN → saída a 24 VDC para acionamento de solenoides, válvulas, relés e sinalizadores. Sem desgaste mecânico.<br><br>
-                                <span>Entrada analógica no CLP:</span> recebe sinais padronizados industrialmente:<br>
-                                — <strong>0–10 V</strong> (tensão) — padrão mais comum<br>
-                                — <strong>4–20 mA</strong> (corrente) — padrão industrial à prova de falha (0 mA = fio rompido)<br>
-                                Resolução típica: 12 bits (0–27648 no S7-1200).<br><br>
-                                <span>Saída analógica no CLP:</span> gera sinal de 0–10 V ou 4–20 mA para controlar inversores de frequência, válvulas proporcionais e atuadores lineares. Diferente do PWM do Arduino, é uma tensão analógica real.
-                            </p>
+                    <!-- Dimerização -->
+                    <div class="card">
+                        <div class="card-content">
+                            <h2>O que é Dimerização?</h2>
+                            <div class="info-grid">
+                                <p>
+                                    <strong>Dimerização</strong> (do inglês <em>dimming</em>) é o controle gradual da
+                                    intensidade luminosa de uma fonte de luz — de totalmente apagada a totalmente acesa
+                                    — passando por todos os níveis intermediários. No Arduino, a dimerização de LEDs é
+                                    feita por <strong>PWM (Pulse Width Modulation)</strong> — Modulação por Largura de
+                                    Pulso.<br><br>
+                                    O PWM gera um sinal digital que alterna entre HIGH e LOW em alta frequência (490–980
+                                    Hz no Arduino). O que varia é o <strong>duty cycle</strong> (razão cíclica): a
+                                    porcentagem do período em que o sinal fica em HIGH. Um duty cycle de 50% significa
+                                    que o LED fica aceso metade do tempo — nossa visão, que não acompanha essa
+                                    frequência, percebe o LED com metade do brilho. A função
+                                    <code>analogWrite(pino, valor)</code> controla o duty cycle com valores de 0 (0% =
+                                    apagado) a 255 (100% = brilho máximo).
+                                </p>
+                            </div>
+                            <br>
+                            <!-- Interactive LED dimmer demo -->
+                            <div class="dimmer-demo">
+                                <p class="dimmer-label">Simulação de Dimerização (arraste o slider)</p>
+                                <div class="led-visual" id="ledDemo"></div>
+                                <input type="range" min="0" max="255" value="200" id="dimmerSlider"
+                                    oninput="updateDimmer(this.value)">
+                                <p class="dimmer-label">analogWrite(9, <span id="dimmerVal">200</span>) → Duty Cycle:
+                                    <span id="dutyVal">78</span>%
+                                </p>
+                            </div>
+                            <script>
+                                function updateDimmer(val) {
+                                    document.getElementById('dimmerVal').textContent = val;
+                                    document.getElementById('dutyVal').textContent = Math.round(val / 255 * 100);
+                                    const opacity = val / 255;
+                                    const led = document.getElementById('ledDemo');
+                                    led.style.opacity = 0.05 + opacity * 0.95;
+                                    const glow = Math.round(opacity * 30);
+                                    led.style.boxShadow = `0 0 ${glow}px #ffcc00, 0 0 ${glow * 2}px rgba(255,200,0,0.4)`;
+                                }
+                                updateDimmer(200);
+                            </script>
                         </div>
                     </div>
-                </div>
 
-                <!-- Dimerização -->
-                <div class="card">
-                    <div class="card-content">
-                        <h2>O que é Dimerização?</h2>
-                        <div class="info-grid">
-                            <p>
-                                <strong>Dimerização</strong> (do inglês <em>dimming</em>) é o controle gradual da intensidade luminosa de uma fonte de luz — de totalmente apagada a totalmente acesa — passando por todos os níveis intermediários. No Arduino, a dimerização de LEDs é feita por <strong>PWM (Pulse Width Modulation)</strong> — Modulação por Largura de Pulso.<br><br>
-                                O PWM gera um sinal digital que alterna entre HIGH e LOW em alta frequência (490–980 Hz no Arduino). O que varia é o <strong>duty cycle</strong> (razão cíclica): a porcentagem do período em que o sinal fica em HIGH. Um duty cycle de 50% significa que o LED fica aceso metade do tempo — nossa visão, que não acompanha essa frequência, percebe o LED com metade do brilho. A função <code>analogWrite(pino, valor)</code> controla o duty cycle com valores de 0 (0% = apagado) a 255 (100% = brilho máximo).
-                            </p>
+                    <!-- Dimerização por tempo -->
+                    <div class="card">
+                        <div class="card-content">
+                            <h2>Dimerização com LED — Programa Temporizado (100 ms)</h2>
+                            <div class="info-grid">
+                                <p>
+                                    Neste exemplo, o LED aumenta e diminui o brilho progressivamente de forma
+                                    automática, usando um temporizador de 100 ms entre cada passo. O efeito "fade" é um
+                                    clássico exemplo de PWM no Arduino.
+                                </p>
+                            </div>
+                            <div class="code-block"><span class="comment">// Dimerização automática com intervalo de 100
+                                    ms</span>
+                                <span class="keyword">const</span> <span class="keyword">int</span> pinoLED = <span
+                                    class="num">9</span>; <span class="comment">// Pino PWM (~)</span>
+                                <span class="keyword">int</span> brilho = <span class="num">0</span>;
+                                <span class="keyword">int</span> passo = <span class="num">5</span>;
+
+                                <span class="keyword">void</span> <span class="func">setup</span>() {
+                                <span class="func">pinMode</span>(pinoLED, OUTPUT);
+                                }
+
+                                <span class="keyword">void</span> <span class="func">loop</span>() {
+                                <span class="func">analogWrite</span>(pinoLED, brilho); <span class="comment">// Aplica
+                                    brilho (0–255)</span>
+                                brilho += passo;
+
+                                <span class="comment">// Inverte direção ao atingir os limites</span>
+                                <span class="keyword">if</span> (brilho &lt;= <span class="num">0</span> || brilho &gt;=
+                                <span class="num">255</span>) {
+                                passo = -passo;
+                                }
+
+                                <span class="func">delay</span>(<span class="num">100</span>); <span class="comment">//
+                                    Aguarda 100 ms entre cada passo</span>
+                                }
+                            </div>
                         </div>
-                        <br>
-                        <!-- Interactive LED dimmer demo -->
-                        <div class="dimmer-demo">
-                            <p class="dimmer-label">Simulação de Dimerização (arraste o slider)</p>
-                            <div class="led-visual" id="ledDemo"></div>
-                            <input type="range" min="0" max="255" value="200" id="dimmerSlider" oninput="updateDimmer(this.value)">
-                            <p class="dimmer-label">analogWrite(9, <span id="dimmerVal">200</span>) → Duty Cycle: <span id="dutyVal">78</span>%</p>
-                        </div>
-                        <script>
-                            function updateDimmer(val) {
-                                document.getElementById('dimmerVal').textContent = val;
-                                document.getElementById('dutyVal').textContent = Math.round(val / 255 * 100);
-                                const opacity = val / 255;
-                                const led = document.getElementById('ledDemo');
-                                led.style.opacity = 0.05 + opacity * 0.95;
-                                const glow = Math.round(opacity * 30);
-                                led.style.boxShadow = `0 0 ${glow}px #ffcc00, 0 0 ${glow*2}px rgba(255,200,0,0.4)`;
-                            }
-                            updateDimmer(200);
-                        </script>
                     </div>
-                </div>
 
-                <!-- Dimerização por tempo -->
-                <div class="card">
-                    <div class="card-content">
-                        <h2>Dimerização com LED — Programa Temporizado (100 ms)</h2>
-                        <div class="info-grid">
-                            <p>
-                                Neste exemplo, o LED aumenta e diminui o brilho progressivamente de forma automática, usando um temporizador de 100 ms entre cada passo. O efeito "fade" é um clássico exemplo de PWM no Arduino.
-                            </p>
+                    <!-- Dimerização por botão push button -->
+                    <div class="card">
+                        <div class="card-content">
+                            <h2>Dimerização com LED por Push Button</h2>
+                            <div class="info-grid">
+                                <p>
+                                    Neste exemplo, cada pressionamento do botão aumenta o brilho do LED em 51 (≈ 20% do
+                                    total), ciclando por 5 níveis: apagado, 25%, 50%, 75% e 100%. Um segundo botão
+                                    diminui o brilho. O debounce é feito por software com <code>delay()</code>.
+                                </p>
+                            </div>
+                            <div class="code-block"><span class="comment">// Dimerização por push button</span>
+                                <span class="keyword">const</span> <span class="keyword">int</span> pinoLED = <span
+                                    class="num">9</span>; <span class="comment">// Pino PWM</span>
+                                <span class="keyword">const</span> <span class="keyword">int</span> botaoMais = <span
+                                    class="num">2</span>; <span class="comment">// Botão aumentar brilho</span>
+                                <span class="keyword">const</span> <span class="keyword">int</span> botaoMenos = <span
+                                    class="num">3</span>; <span class="comment">// Botão diminuir brilho</span>
+                                <span class="keyword">int</span> brilho = <span class="num">0</span>;
+
+                                <span class="keyword">void</span> <span class="func">setup</span>() {
+                                <span class="func">pinMode</span>(pinoLED, OUTPUT);
+                                <span class="func">pinMode</span>(botaoMais, INPUT_PULLUP);
+                                <span class="func">pinMode</span>(botaoMenos, INPUT_PULLUP);
+                                }
+
+                                <span class="keyword">void</span> <span class="func">loop</span>() {
+                                <span class="keyword">if</span> (<span class="func">digitalRead</span>(botaoMais) ==
+                                LOW) {
+                                brilho = <span class="func">min</span>(brilho + <span class="num">51</span>, <span
+                                    class="num">255</span>); <span class="comment">// Aumenta, máx 255</span>
+                                <span class="func">delay</span>(<span class="num">200</span>); <span class="comment">//
+                                    Debounce</span>
+                                }
+                                <span class="keyword">if</span> (<span class="func">digitalRead</span>(botaoMenos) ==
+                                LOW) {
+                                brilho = <span class="func">max</span>(brilho - <span class="num">51</span>, <span
+                                    class="num">0</span>); <span class="comment">// Diminui, mín 0</span>
+                                <span class="func">delay</span>(<span class="num">200</span>);
+                                }
+                                <span class="func">analogWrite</span>(pinoLED, brilho);
+                                }
+                            </div>
                         </div>
-                        <div class="code-block"><span class="comment">// Dimerização automática com intervalo de 100 ms</span>
-<span class="keyword">const</span> <span class="keyword">int</span> pinoLED = <span class="num">9</span>;   <span class="comment">// Pino PWM (~)</span>
-<span class="keyword">int</span> brilho = <span class="num">0</span>;
-<span class="keyword">int</span> passo = <span class="num">5</span>;
-
-<span class="keyword">void</span> <span class="func">setup</span>() {
-  <span class="func">pinMode</span>(pinoLED, OUTPUT);
-}
-
-<span class="keyword">void</span> <span class="func">loop</span>() {
-  <span class="func">analogWrite</span>(pinoLED, brilho);  <span class="comment">// Aplica brilho (0–255)</span>
-  brilho += passo;
-
-  <span class="comment">// Inverte direção ao atingir os limites</span>
-  <span class="keyword">if</span> (brilho &lt;= <span class="num">0</span> || brilho &gt;= <span class="num">255</span>) {
-    passo = -passo;
-  }
-
-  <span class="func">delay</span>(<span class="num">100</span>);  <span class="comment">// Aguarda 100 ms entre cada passo</span>
-}</div>
                     </div>
+
                 </div>
-
-                <!-- Dimerização por botão push button -->
-                <div class="card">
-                    <div class="card-content">
-                        <h2>Dimerização com LED por Push Button</h2>
-                        <div class="info-grid">
-                            <p>
-                                Neste exemplo, cada pressionamento do botão aumenta o brilho do LED em 51 (≈ 20% do total), ciclando por 5 níveis: apagado, 25%, 50%, 75% e 100%. Um segundo botão diminui o brilho. O debounce é feito por software com <code>delay()</code>.
-                            </p>
-                        </div>
-                        <div class="code-block"><span class="comment">// Dimerização por push button</span>
-<span class="keyword">const</span> <span class="keyword">int</span> pinoLED     = <span class="num">9</span>;   <span class="comment">// Pino PWM</span>
-<span class="keyword">const</span> <span class="keyword">int</span> botaoMais  = <span class="num">2</span>;   <span class="comment">// Botão aumentar brilho</span>
-<span class="keyword">const</span> <span class="keyword">int</span> botaoMenos = <span class="num">3</span>;   <span class="comment">// Botão diminuir brilho</span>
-<span class="keyword">int</span> brilho = <span class="num">0</span>;
-
-<span class="keyword">void</span> <span class="func">setup</span>() {
-  <span class="func">pinMode</span>(pinoLED, OUTPUT);
-  <span class="func">pinMode</span>(botaoMais, INPUT_PULLUP);
-  <span class="func">pinMode</span>(botaoMenos, INPUT_PULLUP);
-}
-
-<span class="keyword">void</span> <span class="func">loop</span>() {
-  <span class="keyword">if</span> (<span class="func">digitalRead</span>(botaoMais) == LOW) {
-    brilho = <span class="func">min</span>(brilho + <span class="num">51</span>, <span class="num">255</span>);  <span class="comment">// Aumenta, máx 255</span>
-    <span class="func">delay</span>(<span class="num">200</span>);                          <span class="comment">// Debounce</span>
-  }
-  <span class="keyword">if</span> (<span class="func">digitalRead</span>(botaoMenos) == LOW) {
-    brilho = <span class="func">max</span>(brilho - <span class="num">51</span>, <span class="num">0</span>);     <span class="comment">// Diminui, mín 0</span>
-    <span class="func">delay</span>(<span class="num">200</span>);
-  }
-  <span class="func">analogWrite</span>(pinoLED, brilho);
-}</div>
-                    </div>
-                </div>
-
-            </div>
         </section>
     </main>
 
@@ -221,4 +301,5 @@
         <p>TWY</p>
     </footer>
 </body>
+
 </html>
